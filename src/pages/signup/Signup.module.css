@@ -1,0 +1,114 @@
+.main {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 100vh;
+  width: 100%;
+  background-color: #f9f9f9;
+  /* background-color:blueviolet; */
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Left side - form container */
+.main > div:first-child {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 40px;
+  background: #fff;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+form {
+  width: 100%;
+  max-width: 400px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+h1 {
+  font-size: 2rem;
+  text-align: center;
+  color: #333;
+  margin-bottom: 10px;
+  font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  font-style: italic;
+}
+
+input {
+  padding: 12px;
+  font-size: 1rem;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  outline: none;
+  transition: border-color 0.3s ease;
+}
+
+input:focus {
+  border-color: #4cafef;
+  box-shadow: 0 0 6px rgba(76, 175, 239, 0.2);
+}
+
+button {
+  background-color: #4cafef;
+  background-color: #272831;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s;
+}
+
+button:hover {
+  background-color: #2196f3;
+  transform: translateY(-2px);
+}
+
+p {
+  text-align: center;
+  margin-top: 10px;
+  color: #555;
+  cursor: pointer;
+  transition: color 0.3s;
+}
+
+p:hover {
+  color: #2196f3;
+}
+
+/* Right side - image */
+.main img {
+  flex: 1;
+  width: 100%;
+  height: 100vh;
+  object-fit: cover;
+
+   border-left: 2px solid #f0f0f0;
+
+ 
+}
+
+/* Responsive for smaller screens */
+@media (max-width: 768px) {
+  .main {
+    flex-direction: column;
+  }
+
+  .main img {
+    width: 100%;
+    height: 40vh;
+    border-left: none;
+    border-top: 2px solid #f0f0f0;
+  }
+
+  .main > div:first-child {
+    width: 100%;
+    padding: 20px;
+    box-shadow: none;
+  }
+}

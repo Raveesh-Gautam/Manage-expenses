@@ -1,0 +1,123 @@
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: linear-gradient(90deg, #6d28d9, #9333ea);
+  color: white;
+  padding: 15px 40px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  font-family: 'Poppins', sans-serif;
+  flex-wrap: wrap; /* ✅ Allow items to wrap naturally */
+  gap: 10px;
+}
+
+.welcome {
+  font-size: 1.3rem;
+  font-weight: 500;
+  letter-spacing: 0.5px;
+}
+
+.premium {
+  background: linear-gradient(90deg, #facc15, #f59e0b);
+  color: #1f2937;
+  font-weight: bold;
+  padding: 8px 14px;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s ease;
+  white-space: nowrap;
+}
+
+.premium:hover {
+  transform: translateY(-2px);
+}
+
+.cart {
+  display: flex;
+  align-items: center;
+  background: rgba(255, 255, 255, 0.15);
+  padding: 6px 12px;
+  border-radius: 12px;
+  gap: 8px;
+  cursor: pointer;
+}
+
+.cart img {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+}
+
+.cart span {
+  font-weight: 600;
+  background: white;
+  color: #6d28d9;
+  padding: 2px 8px;
+  border-radius: 10px;
+  font-size: 0.9rem;
+}
+
+.logout {
+  background: transparent;
+  color: white;
+  border: 1px solid white;
+  padding: 8px 14px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.logout:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+/* ✅ Tablet View */
+@media (max-width: 1024px) {
+  .header {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 15px 20px;
+  }
+
+  .welcome {
+    font-size: 1.1rem;
+  }
+
+  .cart {
+    margin-top: 8px;
+  }
+}
+
+/* ✅ Mobile View */
+@media (max-width: 768px) {
+  .premium,
+  .logout {
+    width: 100%;
+    text-align: center;
+  }
+
+  .cart {
+    width: 100%;
+    justify-content: center;
+  }
+}
+
+/* ✅ Small Phones */
+@media (max-width: 480px) {
+  .welcome {
+    font-size: 1rem;
+    text-align: center;
+    width: 100%;
+  }
+
+  .cart span {
+    font-size: 0.8rem;
+  }
+
+  .header {
+    padding: 10px 15px;
+    gap: 6px;
+  }
+}
